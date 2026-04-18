@@ -1,0 +1,2 @@
+CSE01,Computer Science and Engineering,Marzia Ahmed,
+SWE02,Software Engineering,Uttam Kumar Dey,SE216
